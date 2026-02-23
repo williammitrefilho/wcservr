@@ -89,8 +89,4 @@ class MinimalServer
     res['Content-Type'] = 'application/json'
     res.body = { error: message }.to_json
   end
-
-  def welcome(res)
-    res.body = File.read "index.html"
-  end
 end
